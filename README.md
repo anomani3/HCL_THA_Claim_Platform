@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 ﻿# Claims Platform (Chubb APAC take-home)
 
 Claims platform for motor and property: claimants report and track claims; officers pick up, assess and settle them; managers see workload, performance, exposure and provision officer accounts.
@@ -110,3 +111,6 @@ See [docs/AWS_DEPLOYMENT.md](docs/AWS_DEPLOYMENT.md) (ECR + ECS Fargate + RDS Po
 # HCL_THA_Claim_Platform
 ClaimPlatform...
 >>>>>>> origin/main
+=======
+
+>>>>>>> 0d1be40e2fc8dd905a9a9d1f571c0f87acbf1280
