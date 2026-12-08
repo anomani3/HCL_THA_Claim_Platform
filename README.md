@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Claims Platform (Chubb APAC take-home)
 
 Claims platform for motor and property: claimants report and track claims; officers pick up, assess and settle them; managers see workload, performance, exposure and provision officer accounts.
@@ -105,3 +106,7 @@ See [docs/AWS_DEPLOYMENT.md](docs/AWS_DEPLOYMENT.md) (ECR + ECS Fargate + RDS Po
 - No file/document upload for "provide additional information" – free-text only.
 - Integration tests with Testcontainers (Postgres + Kafka) are not written yet.
 - `ddl-auto: none` and Flyway own the schema.
+=======
+# HCL_THA_Claim_Platform
+ClaimPlatform...
+>>>>>>> origin/main
