@@ -1,2 +1,1 @@
-# HCL_THA_Claim_Platform
-ClaimPlatform...
+
